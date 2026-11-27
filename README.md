@@ -1,10 +1,11 @@
 # Creator Asset Variants
 
+![ Creator Asset Variants — Dr Alfie Gordon](assets/promo/cover.jpg)
+
 **One approved design. Editable text. Personal creator codes. A consistent batch of Instagram assets.**
 
 An agent skill for Codex, with a local renderer. Supply a design and a creator list; the agent prepares reusable masters, previews representative variants and generates your batch. No API key, advertising account or platform upload is required for rendering.
 
-![Original demonstration assets](examples/preview.jpg)
 
 ## What it does
 
@@ -41,6 +42,8 @@ For a previously approved template:
 Provide the font if it must match exactly. The skill uses your brand and copy; it does not contain a company-specific style or claims library. Do not commit your campaign assets or creator data to the public repository.
 
 ## Try the included original example
+
+![Original demonstration assets](examples/preview.jpg)
 
 Requires Python 3.10+ with Pillow. In a terminal at the repository root:
 

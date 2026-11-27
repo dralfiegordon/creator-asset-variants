@@ -22,7 +22,15 @@ A flattened photo is not automatically converted into editable vectors. The agen
 
 Copy this repository folder into a supported skills directory and name the folder `creator-asset-variants`. For a project-local installation, put it at `.agents/skills/creator-asset-variants/`, with `SKILL.md` directly inside that folder. See [official skills documentation](https://developers.openai.com/plugins/build/skills).
 
-Then give Codex your image and CSV and say:
+For a guided start, say:
+
+> Use $creator-asset-variants and walk me through getting started.
+
+You’ll get a short **“Hey, Alfie here”** welcome from the creator, an explanation of the finished asset pack, and a choice between the fictional demo and your own design. Your assistant then helps you supply the artwork, changing text, creator codes and formats, without repeating information you already provided. See the [onboarding experience](references/onboarding.md).
+
+The welcome appears when you use the skill, not automatically when you install it. You can skip it or continue an existing batch directly.
+
+If you already have your image and CSV, say:
 
 > Use $creator-asset-variants. Keep this design intact, make the creator name and personal code editable, and prepare 4:5 feed and 9:16 vertical versions for the attached list. Show the longest-name and longest-code examples before creating the full batch.
 
@@ -81,6 +89,10 @@ Tests cover exact mappings, leading zeros, multiple variants, overflow, invalid 
 ## Publish your copy on GitHub
 
 Use this folder as the repository contents. Review the package, repository name and MIT licence, then upload or push it to your chosen repository. Do not include the private `campaigns/`, `exports/` or `private/` folders. No remote repository has been created by this package.
+
+## Creator
+
+Created by **Dr Alfie Gordon**. [Connect with me on LinkedIn](https://www.linkedin.com/in/alfiegordon/) if you find the skill useful or want to share what you make. Connecting is optional; there is no sign-up or usage reporting to the creator.
 
 ## Licence and dependencies
 

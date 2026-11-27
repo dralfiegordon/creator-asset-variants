@@ -7,6 +7,12 @@ description: Turn an existing designed image into a reusable template and genera
 
 Take an approved design and a creator list. Prepare the artwork once, keep changing text in editable layers, and produce consistent per-creator assets with a manifest and previews. Preserve the user's design; do not redesign it merely to make automation easier.
 
+## Welcome and first use
+
+For a first-use or getting-started request, read [the welcome flow](references/onboarding.md). Show the short, attributed welcome from Alfie, explain the finished outputs and offer a fictional demo or the user's own design. Then guide the user through the relevant inputs, reusing anything already supplied. The creator's welcome is a quoted note; the assistant must not claim to be Alfie.
+
+Skip onboarding for returning work, complete briefs and explicit requests to get straight to the task. Do not repeat the creator invitation on revisions, require a social connection, or turn the preview into an extra approval gate. This conversation begins when the skill is used, not when its files are installed.
+
 ## Understand the supplied design
 
 Inspect the actual image or source file before choosing an approach. Identify fixed artwork, existing text, intended variable fields, source dimensions, font, requested output formats and any elements that must stay unchanged. Distinguish a reference screenshot from the artwork intended for output.

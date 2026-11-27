@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Asset Variants"
+  short_description: "Turn one design into personalised creator asset batches"
+  default_prompt: "Use $creator-asset-variants to prepare my design for editable text and generate Instagram assets from my creator names and personal codes."
